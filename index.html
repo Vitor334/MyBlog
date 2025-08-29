@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog do Vítor</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="home.css" id="page-css">
+</head>
+<body>
+    <!-- Cabeçalho -->
+    <header>
+        <div class="container header-content">
+            <div class="logo">Blog do Vítor</div>
+            <nav>
+                <ul>
+                    <li><a href="home.html" class="active" id="home-link">Home</a></li>
+                    <li><a href="about.html" id="about-link">Sobre</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Conteúdo Principal -->
+    <div class="container main-content">
+        <!-- Menu lateral de filtros (visível apenas na Home) -->
+        <aside class="sidebar" id="filters-sidebar">
+            <h2>Filtrar</h2>
+            <ul class="filter-options">
+                <li>
+                    <label>
+                        <input type="checkbox" name="filter" value="todos" checked> Todos
+                    </label>
+                </li>
+                <li>
+                    <label>
+                        <input type="checkbox" name="filter" value="livro" checked> Livros
+                    </label>
+                </li>
+                <li>
+                    <label>
+                        <input type="checkbox" name="filter" value="biografia" checked> Biografias
+                    </label>
+                </li>
+            </ul>
+        </aside>
+
+        <!-- Conteúdo dinâmico -->
+        <main class="content" id="main-content">
+            <!-- Conteúdo será carregado dinamicamente aqui -->
+        </main>
+    </div>
+
+    <!-- Rodapé -->
+    <footer>
+        <div class="container footer-content">
+            <p>&copy; 2025 Meu Blog Literário.</p>
+            <div class="social-links">
+                <a href="#"><i class="fab fa-instagram"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
